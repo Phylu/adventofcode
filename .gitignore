@@ -1,0 +1,8 @@
+/target/
+**/*.rs.bk
+
+# Puzzle inputs and examples must not be published:
+# https://adventofcode.com/about
+/inputs/
+/examples/
+.aoc-session
